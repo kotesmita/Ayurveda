@@ -1,0 +1,121 @@
+[
+  {
+    "id": 1,
+    "name": "Ashwagandha Powder",
+    "price": "₹350",
+    "image": "img/ashwagandha.webp",
+    "shortDescription": "Helps reduce stress and boost immunity.",
+    "description": "Ashwagandha is one of the most powerful herbs in Ayurveda. It helps reduce stress, improve strength, and boost immunity.",
+    "ingredients": [
+      "100% Pure Ashwagandha Root Powder"
+    ],
+    "benefits": [
+      "Reduces stress and anxiety",
+      "Boosts immunity",
+      "Improves stamina and strength",
+      "Supports better sleep"
+    ],
+    "howToUse": "Take 1 teaspoon of Ashwagandha powder with warm milk or water once or twice daily after meals.",
+    "storage": "Store in a cool and dry place away from sunlight. Keep the container tightly closed after use."
+  },
+  {
+    "id": 2,
+    "name": "Triphala Tablets",
+    "price": "₹250",
+    "image": "img/triphla.jpg",
+    "shortDescription": "Supports digestion and detoxification.",
+    "description": "Triphala is a traditional Ayurvedic herbal formulation combining three fruits: Amla, Haritaki, and Bibhitaki. It is widely known for gently promoting digestion and systemic detoxification.",
+    "ingredients": [
+      "Amla (Phyllanthus emblica)",
+      "Haritaki (Terminalia chebula)",
+      "Bibhitaki (Terminalia bellerica)"
+    ],
+    "benefits": [
+      "Supports healthy digestion",
+      "Aids in natural systemic detoxification",
+      "Promotes regular bowel movements",
+      "Rich in antioxidants"
+    ],
+    "howToUse": "Take 1-2 tablets twice daily with lukewarm water, preferably after meals or as directed by a healthcare professional.",
+    "storage": "Store in a cool and dry place away from sunlight. Keep the container tightly closed after use."
+  },
+  {
+    "id": 3,
+    "name": "Neem Oil",
+    "price": "₹180",
+    "image": "img/Neem-Oil.webp",
+    "shortDescription": "Natural solution for skin and hair care.",
+    "description": "Cold-pressed from the seeds of the neem tree, this oil is a potent natural remedy for various skin and hair conditions due to its antibacterial and anti-inflammatory properties.",
+    "ingredients": [
+      "100% Pure Cold-Pressed Neem Oil"
+    ],
+    "benefits": [
+      "Relieves dry skin and soothes itchiness",
+      "Helps combat acne and skin blemishes",
+      "Promotes a healthy scalp and reduces dandruff",
+      "Natural insect repellent"
+    ],
+    "howToUse": "For skin: Dilute with a carrier oil and apply to affected areas. For hair: Massage into the scalp and leave for 30 minutes before washing.",
+    "storage": "Store in a cool and dry place away from sunlight. May solidify in cool temperatures; gently warm to liquefy."
+  },
+  {
+    "id": 4,
+    "name": "Amla Powder",
+    "price": "₹220",
+    "image": "img/amla-powder.webp",
+    "shortDescription": "Rich in Vitamin C and improves immunity.",
+    "description": "Amla, or Indian Gooseberry, is celebrated as an excellent natural source of Vitamin C and antioxidants, promoting overall health and vitality.",
+    "ingredients": [
+      "100% Pure Amla (Indian Gooseberry) Fruit Powder"
+    ],
+    "benefits": [
+      "Exceptional source of natural Vitamin C",
+      "Strengthens the immune system",
+      "Promotes healthy, glowing skin",
+      "Supports strong and healthy hair growth"
+    ],
+    "howToUse": "Take 1 teaspoon daily mixed with warm water, honey, or your favorite smoothie.",
+    "storage": "Store in a cool and dry place away from sunlight. Keep the container tightly closed after use."
+  },
+  {
+    "id": 5,
+    "name": "Brahmi Capsules",
+    "price": "₹400",
+    "image": "img/herbal-brahmi.webp",
+    "shortDescription": "Improves memory and brain function.",
+    "description": "Brahmi is an Ayurvedic adaptogen known for its rejuvenating properties on the mind. It helps to enhance cognitive functions, focus, and overall mental clarity.",
+    "ingredients": [
+      "Brahmi (Bacopa monnieri) Extract"
+    ],
+    "benefits": [
+      "Enhances memory and concentration",
+      "Supports healthy brain function",
+      "Helps balance emotions and reduce mental fatigue",
+      "Promotes a calm and clear mind"
+    ],
+    "howToUse": "Take 1 capsule twice daily, preferably with meals or as directed by a healthcare professional.",
+    "storage": "Store in a cool, dry place. Keep out of reach of children."
+  },
+  {
+    "id": 6,
+    "name": "Herbal Hair Oil",
+    "price": "₹300",
+    "image": "img/herbal oil.jpg",
+    "shortDescription": "Strengthens hair and reduces hair fall.",
+    "description": "A traditional blend of nourishing herbs infused in pure oils, designed to deeply condition the scalp, strengthen roots, and promote thick, lustrous hair.",
+    "ingredients": [
+      "Sesame Oil Base",
+      "Bhringraj Extract",
+      "Amla Extract",
+      "Hibiscus Flowers"
+    ],
+    "benefits": [
+      "Reduces hair fall and thinning",
+      "Stimulates hair follicles for new growth",
+      "Conditions dry and frizzy hair",
+      "Prevents premature graying"
+    ],
+    "howToUse": "Gently massage into the scalp and hair from root to tip. Leave on for at least an hour or overnight before washing with a mild shampoo.",
+    "storage": "Store in a cool and dry place away from sunlight. Keep away from moisture."
+  }
+]

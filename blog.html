@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ayurvedic Blog</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f7f2;
+      }
+
+      /* Header */
+
+      header {
+        background: #2e7d32;
+        color: white;
+        padding: 15px;
+      }
+
+      header h1 {
+        margin: 0;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin-right: 20px;
+        font-weight: bold;
+      }
+
+      /* Blog Title */
+
+      .blog-title {
+        text-align: center;
+        padding: 40px;
+      }
+
+      .blog-title h2 {
+        color: #2e7d32;
+      }
+
+      /* Blog Container */
+
+      .blog-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        padding: 40px;
+      }
+
+      /* Blog Card */
+
+      .blog-card {
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+      }
+
+      .blog-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .blog-content {
+        padding: 20px;
+      }
+
+      .blog-content h3 {
+        color: #2e7d32;
+      }
+
+      .blog-content p {
+        font-size: 14px;
+        line-height: 1.6;
+      }
+
+      /* Button */
+
+      .btn {
+        background: #2e7d32;
+        color: white;
+        padding: 8px 15px;
+        border-radius: 5px;
+        text-decoration: none;
+        display: inline-block;
+        margin-top: 10px;
+      }
+
+      .btn:hover {
+        background: #1b5e20;
+      }
+
+      /* Footer */
+
+      footer {
+        background: #2e7d32;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 40px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Ayurveda Wellness</h1>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="product.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <div class="blog-title">
+      <h2>Ayurvedic Health Blog</h2>
+      <p>Natural tips for a healthy lifestyle</p>
+    </div>
+
+    <section class="blog-container">
+      <!-- Blog 1 -->
+
+      <div class="blog-card">
+        <img
+          src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71"
+        />
+
+        <div class="blog-content">
+          <h3>Benefits of Ashwagandha</h3>
+
+          <p>
+            Ashwagandha is a powerful Ayurvedic herb that helps reduce stress,
+            improve energy levels, and strengthen the immune system.
+          </p>
+
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </div>
+
+      <!-- Blog 2 -->
+
+      <div class="blog-card">
+        <img
+          src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d"
+        />
+
+        <div class="blog-content">
+          <h3>Top Herbs for Immunity</h3>
+
+          <p>
+            Herbs like Tulsi, Giloy, and Amla are widely used in Ayurveda to
+            improve immunity and protect the body from infections.
+          </p>
+
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </div>
+
+      <!-- Blog 3 -->
+
+      <div class="blog-card">
+        <img
+          src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6"
+        />
+
+        <div class="blog-content">
+          <h3>Natural Remedies for Digestion</h3>
+
+          <p>
+            Ayurveda suggests natural remedies like Triphala, ginger, and cumin
+            to improve digestion and maintain gut health.
+          </p>
+
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </div>
+
+      <!-- Blog 4 -->
+
+      <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1543362906-acfc16c67564" />
+
+        <div class="blog-content">
+          <h3>Ayurvedic Hair Care Tips</h3>
+
+          <p>
+            Using herbal oils such as Bhringraj oil and Amla oil can strengthen
+            hair roots and reduce hair fall naturally.
+          </p>
+
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Ayurveda Wellness | All Rights Reserved</p>
+    </footer>
+  </body>
+</html>

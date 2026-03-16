@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Details</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial;
+        background: #f4f7f2;
+      }
+
+      /* Header */
+
+      header {
+        background: #2e7d32;
+        color: white;
+        padding: 15px;
+      }
+
+      header h1 {
+        margin: 0;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin-right: 20px;
+        font-weight: bold;
+      }
+
+      /* Product Section */
+
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 40px;
+        gap: 40px;
+        justify-content: center;
+      }
+
+      /* Image */
+
+      .product-image {
+        width: 350px;
+      }
+
+      .product-image img {
+        width: 100%;
+        border-radius: 10px;
+      }
+
+      /* Details */
+
+      .product-details {
+        max-width: 500px;
+      }
+
+      .product-details h2 {
+        color: #2e7d32;
+      }
+
+      .price {
+        font-size: 20px;
+        font-weight: bold;
+        margin: 10px 0;
+      }
+
+      /* Button */
+
+      .btn {
+        background: #2e7d32;
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 10px;
+      }
+
+      .btn:hover {
+        background: #1b5e20;
+      }
+
+      /* Info Sections */
+
+      .info {
+        margin-top: 20px;
+      }
+
+      .info h3 {
+        color: #2e7d32;
+      }
+
+      /* Footer */
+
+      footer {
+        background: #2e7d32;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 40px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Ayurvedic Wellness</h1>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="product.html">Products</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <section class="container" id="product-container">
+      <p>Loading product details...</p>
+    </section>
+
+    <script>
+      async function fetchProductDetails() {
+        const urlParams = new URLSearchParams(window.location.search);
+        const productId = urlParams.get('id');
+
+        if (!productId) {
+          document.getElementById('product-container').innerHTML = '<p>Product not found. Please go back and select a product.</p>';
+          return;
+        }
+
+        try {
+          const response = await fetch(`/api/products/${productId}`);
+          if (!response.ok) {
+            throw new Error('Product not found');
+          }
+          const product = await response.json();
+
+          const ingredientsHtml = product.ingredients.map(ing => `<li>${ing}</li>`).join('');
+          const benefitsHtml = product.benefits.map(ben => `<li>${ben}</li>`).join('');
+
+          document.getElementById('product-container').innerHTML = `
+            <div class="product-image">
+              <img src="${product.image}" alt="${product.name}" />
+            </div>
+            <div class="product-details">
+              <h2>${product.name}</h2>
+              <p class="price">${product.price}</p>
+              <p>${product.description}</p>
+              <button class="btn">Add to Cart</button>
+              
+              <div class="info">
+                <h3>Ingredients</h3>
+                <ul>${ingredientsHtml}</ul>
+              </div>
+
+              <div class="info">
+                <h3>Benefits</h3>
+                <ul>${benefitsHtml}</ul>
+              </div>
+
+              <div class="info">
+                <h3>How to Use</h3>
+                <p>${product.howToUse}</p>
+              </div>
+
+              <div class="info">
+                <h3>Storage</h3>
+                <p>${product.storage}</p>
+              </div>
+            </div>
+          `;
+        } catch (error) {
+          document.getElementById('product-container').innerHTML = '<p>Error loading product details. Please try again later.</p>';
+          console.error(error);
+        }
+      }
+
+      fetchProductDetails();
+    </script>
+
+    <footer>
+      <p>© 2026 Ayurveda Wellness | All Rights Reserved</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - Ayurvedic Wellness</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7f2;
+    }
+
+    /* Header */
+
+    header {
+      background: #2e7d32;
+      color: white;
+      padding: 15px;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-right: 20px;
+      font-weight: bold;
+    }
+
+    /* Contact Section */
+
+    .contact-section {
+      padding: 50px;
+      text-align: center;
+    }
+
+    .contact-section h2 {
+      color: #2e7d32;
+    }
+
+    /* Contact Form */
+
+    .contact-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 30px;
+    }
+
+    form {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      width: 350px;
+    }
+
+    form input,
+    form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    form textarea {
+      height: 100px;
+    }
+
+    /* Button */
+
+    .btn {
+      background: #2e7d32;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #1b5e20;
+    }
+
+    /* Contact Info */
+
+    .contact-info {
+      max-width: 350px;
+      text-align: left;
+    }
+
+    .contact-info h3 {
+      color: #2e7d32;
+    }
+
+    /* Footer */
+
+    footer {
+      background: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Ayurvedic Wellness</h1>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="product.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="contact-section">
+    <h2>Contact Us</h2>
+    <p>We would love to hear from you.</p>
+
+    <div class="contact-container">
+      <!-- Contact Form -->
+
+      <form id="contactForm">
+        <label>Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required />
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required />
+
+        <label>Message</label>
+        <textarea id="message" placeholder="Write your message" required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+        <div id="statusMessage" style="margin-top: 15px; font-weight: bold;"></div>
+      </form>
+
+      <!-- Contact Information -->
+
+      <div class="contact-info">
+        <h3>Contact Information</h3>
+
+        <p>
+          <b>Address:</b><br />
+          Ayurveda Wellness Pvt Ltd<br />
+          Pune, Maharashtra, India
+        </p>
+
+        <p>
+          <b>Phone:</b><br />
+          +91 8888115934
+        </p>
+
+        <p>
+          <b>Email:</b><br />
+          kotegamphu@gmail.com
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Ayurveda Wellness | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const message = document.getElementById('message').value;
+      const statusDiv = document.getElementById('statusMessage');
+
+      statusDiv.style.color = '#2e7d32';
+      statusDiv.textContent = 'Sending...';
+
+      try {
+        const response = await fetch('/api/contact', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({ name, email, message })
+        });
+
+        const result = await response.json();
+
+        if (response.ok) {
+          statusDiv.style.color = 'green';
+          statusDiv.textContent = 'Message sent successfully!';
+          document.getElementById('contactForm').reset();
+        } else {
+          statusDiv.style.color = 'red';
+          statusDiv.textContent = result.error || 'Failed to send message.';
+        }
+      } catch (error) {
+        statusDiv.style.color = 'red';
+        statusDiv.textContent = 'An error occurred. Please try again later.';
+        console.error(error);
+      }
+    });
+  </script>
+</body>
+
+</html>

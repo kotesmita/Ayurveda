@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Products - Ayurveda Wellness</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f7f2;
+      }
+
+      /* Header */
+
+      header {
+        background: #2e7d32;
+        color: white;
+        padding: 15px;
+      }
+
+      header h1 {
+        margin: 0;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin-right: 20px;
+        font-weight: bold;
+      }
+
+      /* Page Title */
+
+      .page-title {
+        text-align: center;
+        padding: 30px;
+      }
+
+      /* Product Grid */
+
+      .product-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+        padding: 40px;
+      }
+
+      /* Product Card */
+
+      .product {
+        background: white;
+        border-radius: 10px;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .product img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+
+      .product h3 {
+        color: #2e7d32;
+      }
+
+      .product p {
+        font-size: 14px;
+      }
+
+      .price {
+        font-weight: bold;
+        color: #444;
+      }
+
+      /* Button */
+
+      .btn {
+        background: #2e7d32;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 5px;
+        text-decoration: none;
+        display: inline-block;
+      }
+
+      .btn:hover {
+        background: #1b5e20;
+      }
+
+      .btn:hover {
+        background: #1b5e20;
+      }
+
+      /* Footer */
+
+      footer {
+        background: #2e7d32;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Ayurvedic Wellness</h1>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="product.html">Products</a>
+
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <div class="page-title">
+      <h2>Our Ayurvedic Products</h2>
+      <p>Natural herbal products for healthy living</p>
+    </div>
+
+    <section class="product-container">
+      <div class="product">
+        <img src="img/ashwagandha.webp" />
+        <h3>Ashwagandha Powder</h3>
+        <p>Helps reduce stress and boost immunity.</p>
+        <p class="price">₹350</p>
+        <a href="./productdetail.html?id=1" class="btn">View Details</a>
+      </div>
+
+      <div class="product">
+        <img src="img/triphla.jpg" />
+        <h3>Triphala Tablets</h3>
+        <p>Supports digestion and detoxification.</p>
+        <p class="price">₹250</p>
+        <a href="./productdetail.html?id=2" class="btn">View Details</a>
+      </div>
+
+      <div class="product">
+        <img src="img/Neem-Oil.webp" />
+        <h3>Neem Oil</h3>
+        <p>Natural solution for skin and hair care.</p>
+        <p class="price">₹180</p>
+        <a href="./productdetail.html?id=3" class="btn">View Details</a>
+      </div>
+
+      <div class="product">
+        <img src="img/amla-powder.webp" />
+        <h3>Amla Powder</h3>
+        <p>Rich in Vitamin C and improves immunity.</p>
+        <p class="price">₹220</p>
+        <a href="./productdetail.html?id=4" class="btn">View Details</a>
+      </div>
+
+      <div class="product">
+        <img src="img/herbal-brahmi.webp" />
+        <h3>Brahmi Capsules</h3>
+        <p>Improves memory and brain function.</p>
+        <p class="price">₹400</p>
+        <a href="./productdetail.html?id=5" class="btn">View Details</a>
+      </div>
+
+      <div class="product">
+        <img src="img/herbal oil.jpg" />
+        <h3>Herbal Hair Oil</h3>
+        <p>Strengthens hair and reduces hair fall.</p>
+        <p class="price">₹300</p>
+        <a href="./productdetail.html?id=6" class="btn">View Details</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Ayurveda Wellness | All Rights Reserved</p>
+    </footer>
+  </body>
+</html>
